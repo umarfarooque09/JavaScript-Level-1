@@ -961,5 +961,411 @@
 // alert(greeting);
 
 
+// Assignment 13-15
+
+//  Empty array using JS literal notation
+
+// var studentNames = [];
 
 
+// var studentNamesObj = new Array();
+
+
+// var fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+
+// var numbers = [10, 20, 30, 40, 50];
+
+
+// var isPassed = [true, false, true, false];
+
+
+// var mixedArray = ["Umar", 19, true, 95.5];
+
+
+// var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+
+// document.writeln("<h2>Qualifications in Pakistan:</h2>");
+// document.writeln("1) " + qualifications[0] + "<br>");
+// document.writeln("2) " + qualifications[1] + "<br>");
+// document.writeln("3) " + qualifications[2] + "<br>");
+// document.writeln("4) " + qualifications[3] + "<br>");
+// document.writeln("5) " + qualifications[4] + "<br>");
+// document.writeln("6) " + qualifications[5] + "<br>");
+// document.writeln("7) " + qualifications[6] + "<br>");
+// document.writeln("8) " + qualifications[7] + "<br>");
+
+
+// Store student names
+// var students = ["Umar", "Ali", "Ayesha"];
+
+
+// var scores = [450, 380, 420];
+
+
+// var totalMarks = 500;
+
+
+// document.writeln("<h2>Students Scores and Percentages:</h2>");
+
+// document.writeln(students[0] + " scored " + scores[0] + " out of " + totalMarks +
+// " (" + (scores[0] / totalMarks * 100) + "%)<br>");
+
+// document.writeln(students[1] + " scored " + scores[1] + " out of " + totalMarks +
+// " (" + (scores[1] / totalMarks * 100) + "%)<br>");
+
+// document.writeln(students[2] + " scored " + scores[2] + " out of " + totalMarks +
+// " (" + (scores[2] / totalMarks * 100) + "%)<br>");
+
+// colors name
+
+
+// var colors = ["Red", "Green", "Blue", "Yellow"];
+// document.writeln("<h3>Original Colors:</h3>" + colors + "<br><br>");
+
+
+// var addStart = prompt("Which color do you want to add to the beginning?");
+// colors.unshift(addStart);
+// document.writeln("<b>After adding color to the beginning:</b> " + colors + "<br><br>");
+
+// var addEnd = prompt("Which color do you want to add to the end?");
+// colors.push(addEnd);
+// document.writeln("<b>After adding color to the end:</b> " + colors + "<br><br>");
+
+
+// colors.unshift("Purple", "Pink");
+// document.writeln("<b>After adding two more colors to the beginning:</b> " + colors + "<br><br>");
+
+
+// colors.shift();
+// document.writeln("<b>After deleting the first color:</b> " + colors + "<br><br>");
+
+
+// colors.pop();
+// document.writeln("<b>After deleting the last color:</b> " + colors + "<br><br>");
+
+
+// var indexToAdd = +prompt("At which index do you want to add a color?");
+// var colorToAdd = prompt("Enter the color name you want to add:");
+
+// if (indexToAdd === 0) {
+//     colors.unshift(colorToAdd);
+// } 
+// else if (indexToAdd >= colors.length) {
+//     colors.push(colorToAdd);
+// } 
+// else if (indexToAdd === 1) {
+//     var first = colors[0];
+//     var second = colors[1];
+//     colors = [first, colorToAdd, second, colors[2], colors[3]];
+// } 
+// else {
+//     alert("Sorry, this simple version only adds at start, end or index 1.");
+// }
+
+// document.writeln("<b>After adding color at index " + indexToAdd + ":</b> " + colors + "<br><br>");
+
+
+// var indexToDelete = +prompt("At which index do you want to delete color(s)?");
+// var numToDelete = +prompt("How many colors do you want to delete?");
+
+// if (indexToDelete === 0) {
+//     colors.shift();
+// } 
+// else if (indexToDelete === colors.length - 1) {
+//     colors.pop();
+// } 
+// else {
+//     alert("This version can only delete first or last color.");
+// }
+
+// document.writeln("<b>After deleting color(s):</b> " + colors + "<br><br>");
+
+
+// Store student scores in an array
+
+
+// var scores = [320, 230, 480, 120];
+// document.writeln("<h3>Scores of Students:</h3>" + scores + "<br><br>");
+
+// // Manually sort in ascending order 
+// if (scores[0] > scores[1]) {
+//     var temp = scores[0];
+//     scores[0] = scores[1];
+//     scores[1] = temp;
+// }
+// if (scores[1] > scores[2]) {
+//     var temp = scores[1];
+//     scores[1] = scores[2];
+//     scores[2] = temp;
+// }
+// if (scores[2] > scores[3]) {
+//     var temp = scores[2];
+//     scores[2] = scores[3];
+//     scores[3] = temp;
+// }
+// if (scores[0] > scores[1]) {
+//     var temp = scores[0];
+//     scores[0] = scores[1];
+//     scores[1] = temp;
+// }
+// if (scores[1] > scores[2]) {
+//     var temp = scores[1];
+//     scores[1] = scores[2];
+//     scores[2] = temp;
+// }
+// if (scores[0] > scores[1]) {
+//     var temp = scores[0];
+//     scores[0] = scores[1];
+//     scores[1] = temp;
+// }
+
+// // Show sorted array
+// document.writeln("<h3>Ordered Scores of Students:</h3>" + scores);
+
+//  array of city names
+
+
+// var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+
+
+// document.writeln("<h3>Cities List:</h3>" + cities + "<br><br>");
+
+
+// var selectedCities = [];
+
+
+// selectedCities[0] = cities[1];
+// selectedCities[1] = cities[2];
+// selectedCities[2] = cities[3];
+
+
+// document.writeln("<h3>Selected Cities List:</h3>" + selectedCities);
+
+ // array of words
+// var arr = ["This", "is", "my", "cat"];
+
+// // Show the original array
+// document.writeln("<h3>Array:</h3>" + arr + "<br><br>");
+
+// // Join all words into a single string
+// var singleString = arr.join(" ");
+
+// // Show the single string
+// document.writeln("<h3>String:</h3>" + singleString);
+
+// Make an empty array
+// var fifoArray = [];
+
+// // Add values one by one
+// fifoArray.push("Keyboard");
+// fifoArray.push("Mouse");
+// fifoArray.push("Printer");
+// fifoArray.push("Monitor");
+
+// // Show the stored values
+// document.writeln("<h3>Devices:</h3>" + fifoArray + "<br><br>");
+
+// // Access and remove values in the same order (FIFO)
+// document.writeln("<h3>Out:</h3>" + fifoArray.shift() + "<br>");
+// document.writeln("<h3>Out:</h3>" + fifoArray.shift() + "<br>");
+// document.writeln("<h3>Out:</h3>" + fifoArray.shift() + "<br>");
+// document.writeln("<h3>Out:</h3>" + fifoArray.shift() + "<br>");
+
+// // Make an empty array
+// var lifoArray = [];
+
+// // Add values one by one
+// lifoArray.push("Keyboard");
+// lifoArray.push("Mouse");
+// lifoArray.push("Printer");
+// lifoArray.push("Monitor");
+
+// // Show the stored values
+// document.writeln("<h3>Devices:</h3>" + lifoArray + "<br><br>");
+
+// // Access and remove values in reverse order (LIFO)
+// document.writeln("<h3>Out:</h3>" + lifoArray.pop() + "<br>");
+// document.writeln("<h3>Out:</h3>" + lifoArray.pop() + "<br>");
+// document.writeln("<h3>Out:</h3>" + lifoArray.pop() + "<br>");
+// document.writeln("<h3>Out:</h3>" + lifoArray.pop() + "<br>");
+
+// Make an array of phone manufacturers
+// var phoneManufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+// // Start dropdown
+// document.writeln("<h3>Select a Phone Manufacturer:</h3>");
+// document.writeln("<select>");
+
+// // Add each brand inside the dropdown
+// document.writeln("<option>" + phoneManufacturers[0] + "</option>");
+// document.writeln("<option>" + phoneManufacturers[1] + "</option>");
+// document.writeln("<option>" + phoneManufacturers[2] + "</option>");
+// document.writeln("<option>" + phoneManufacturers[3] + "</option>");
+// document.writeln("<option>" + phoneManufacturers[4] + "</option>");
+// document.writeln("<option>" + phoneManufacturers[5] + "</option>");
+
+// // End dropdown
+// document.writeln("</select>");
+
+// Exercise: 1
+
+// Comments can make code readable
+
+// var myString = "Hello World";  
+// var myBoolean = true;           
+// var myUndefined;                  
+// var myNull = null;           
+
+
+// var a, b, c, d;
+
+
+// var name = "Umar";
+// var age = 18;
+// var country = "Pakistan";
+// var isStudent = true;
+
+
+// var firstName = "Umar";
+// var lastName = "Farooque";
+// var maritalStatus = "Single";
+// var myCountry = "Pakistan";
+// var myAge = 18;
+
+
+// var firstName2 = "Umar", lastName2 = "Farooque", maritalStatus2 = "Single", country2 = "Pakistan", age2 = 18;
+
+
+// var myAge = 25;
+// var yourAge = 30;
+
+// console.log("I am " + myAge + " years old.");
+// console.log("You are " + yourAge + " years old.");
+
+// Exercise:2
+
+// 1. Declare variables and use typeof
+// var first_Name = "Umar";
+// var last_Name = "Farooque";
+// var country = "Pakistan";
+// var city = "Karachi";
+// var age = 18;
+// var isMarried = false;
+// var year = 2025;
+
+// document.write("first_Name: " + typeof first_Name + "<br>");
+// document.write("last_Name: " + typeof last_Name + "<br>");
+// document.write("country: " + typeof country + "<br>");
+// document.write("city: " + typeof city + "<br>");
+// document.write("age: " + typeof age + "<br>");
+// document.write("isMarried: " + typeof isMarried + "<br>");
+// document.write("year: " + typeof year + "<br><br>");
+
+
+// // 2. Check if '10' == 10
+// document.write("'10' == 10 → " + ('10' == 10) + "<br>");
+
+// // 3. Check if '10' === 10
+// document.write("'10' === 10 → " + ('10' === 10) + "<br><br>");
+
+
+// // 4. Boolean true/false examples
+// // True values
+// document.write("True Examples:<br>");
+// document.write("(5 > 2) → " + (5 > 2) + "<br>");
+// document.write("(10 == '10') → " + (10 == '10') + "<br>");
+// document.write("(true || false) → " + (true || false) + "<br><br>");
+
+// // False values
+// document.write("False Examples:<br>");
+// document.write("(5 < 2) → " + (5 < 2) + "<br>");
+// document.write("(10 === '10') → " + (10 === '10') + "<br>");
+// document.write("(false && true) → " + (false && true) + "<br><br>");
+
+
+// // 5. Comparison results
+// document.write("Comparison Results:<br>");
+// document.write("4 > 3 → " + (4 > 3) + "<br>");
+// document.write("4 >= 3 → " + (4 >= 3) + "<br>");
+// document.write("4 < 3 → " + (4 < 3) + "<br>");
+// document.write("4 <= 3 → " + (4 <= 3) + "<br>");
+// document.write("4 == 4 → " + (4 == 4) + "<br>");
+// document.write("4 === 4 → " + (4 === 4) + "<br>");
+// document.write("4 != 4 → " + (4 != 4) + "<br>");
+// document.write("4 !== 4 → " + (4 !== 4) + "<br>");
+// document.write("4 != '4' → " + (4 != '4') + "<br>");
+// document.write("4 == '4' → " + (4 == '4') + "<br>");
+// document.write("4 === '4' → " + (4 === '4') + "<br><br>");
+
+
+// // 6. Area of a triangle
+// var base = +prompt("Enter base of the triangle:");
+// var height = +prompt("Enter height of the triangle:");
+// var area = 0.5 * base * height;
+// document.write("The area of the triangle is: " + area + "<br><br>");
+
+
+// // 7. Perimeter of a triangle
+// var a = +prompt("Enter side a:");
+// var b = +prompt("Enter side b:");
+// var c = +prompt("Enter side c:");
+// var perimeter = a + b + c;
+// document.write("The perimeter of the triangle is: " + perimeter + "<br><br>");
+
+
+// // 8. Calculate weekly earning
+// var hours = +prompt("Enter hours worked:");
+// var rate = +prompt("Enter rate per hour:");
+// var earning = hours * rate;
+// document.write("Your weekly earning is " + earning);
+
+// Exercise:3
+
+// 1. Check driving eligibility
+// var age = prompt("Enter your age:");
+
+// if (age === "" || isNaN(age)) {
+//     alert("Please enter your age in numbers");
+// } 
+// else if (age >= 18) {
+//     alert("You are old enough to drive.");
+// } 
+// else {
+//     var waitYears = 18 - age;
+//     alert("You are left with " + waitYears + " years to drive.");
+// }
+
+
+
+// // 2. Check if a number is even or odd
+// var number = prompt("Enter a number:");
+
+// if (number === "" || isNaN(number)) {
+//     alert("Please enter a valid number.");
+// } 
+// else if (number % 2 === 0) {
+//     alert(number + " is an even number.");
+// } 
+// else {
+//     alert(number + " is an odd number.");
+// }
+
+
+
+// // 3. Compare two ages
+// let myAge = 250;
+// let yourAge = 25;
+
+// if (myAge > yourAge) {
+//     let diff = myAge - yourAge;
+//     alert("I am " + diff + " years older than you.");
+// } 
+// else if (yourAge > myAge) {
+//     let diff = yourAge - myAge;
+//     alert("You are " + diff + " years older than me.");
+// } 
+// else {
+//     alert("We are the same age!");
+// }
